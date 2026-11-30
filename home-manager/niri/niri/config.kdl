@@ -232,8 +232,8 @@ spawn-sh-at-startup "systemctl --user restart xdg-desktop-portal.service xdg-des
 spawn-sh-at-startup "openrgb -p classic"
 
 spawn-at-startup "firefox"
-spawn-at-startup "spotify"
-spawn-at-startup "vesktop"
+// spawn-at-startup "spotify"
+// spawn-at-startup "vesktop"
 spawn-at-startup "kitty"
 
 
