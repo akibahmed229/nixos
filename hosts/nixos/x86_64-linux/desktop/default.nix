@@ -177,7 +177,7 @@ in {
     # -------------------- Core Networking Configuration ----------------------
     networking = {
       en = true;
-      defaultGateway = {
+      defaultGateway = lib.mkIf (!config.nm.pppd.en) {
         address = "192.168.0.1";
         interface = "enp4s0";
       };
