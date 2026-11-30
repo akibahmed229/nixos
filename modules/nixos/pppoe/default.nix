@@ -45,6 +45,8 @@ with lib; let
 
           noipdefault
           defaultroute
+          # replacedefaultroute
+          # usepeerdns
         '';
         description = "Extra configuration lines to append to the pppd configuration file.";
       };
@@ -58,12 +60,8 @@ in {
     peers = mkOption {
       type = types.attrsOf peerType;
       default = {};
-      example = literalExample ''
-        edpnet = {
-          username = "user@isp.net";
-          password = "super-secret-password";
-          interface = "eth0";
-        };
+      example = literalExpression ''
+        { edpnet = { username = "user@isp.net"; password = "..."; interface = "eth0"; }; }
       '';
       description = "An attribute set of PPPoE peer configurations.";
     };
@@ -116,12 +114,12 @@ in {
       mapAttrs
       (name: peer: {
         # Pass through the standard options
-        en = peer.en;
+        enable = peer.en;
         autostart = peer.autostart;
 
         # Construct the final pppd configuration file content
         config = ''
-          plugin rp-pppoe.so ${peer.interface}
+          plugin  pppoe.so ${peer.interface}
 
           name "${peer.username}"
           password "${peer.password}"
@@ -131,5 +129,9 @@ in {
       })
       # Only process peers that are explicitly end
       (filterAttrs (name: peer: peer.en) cfg.peers);
+
+    networking.networkmanager.unmanaged = ["enp4s0"];
+    networking.interfaces.enp4s0.useDHCP = false;
+    networking.nameservers = ["1.1.1.1" "8.8.8.8"];
   };
 }
