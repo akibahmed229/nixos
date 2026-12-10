@@ -55,6 +55,7 @@
     config = {
       common = {
         default = ["gnome" "gtk"];
+        "org.freedesktop.impl.portal.FileChooser" = ["gtk"];
       };
       # niri = {
       #   # Niri-specific section to assign portals properly

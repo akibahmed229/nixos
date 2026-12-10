@@ -20,6 +20,7 @@ in {
     config = {
       common = {
         default = ["gnome" "gtk"];
+        "org.freedesktop.impl.portal.FileChooser" = ["gtk"];
       };
     };
     extraPortals = with pkgs; [
