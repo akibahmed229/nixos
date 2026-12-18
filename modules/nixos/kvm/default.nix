@@ -13,7 +13,8 @@
   pkgs,
   ...
 }:
-with lib; let
+with lib;
+let
   cfg = config.nm.kvm;
 in {
   options = {
@@ -40,7 +41,6 @@ in {
   config = lib.mkIf cfg.en {
     # 1. Essential KVM/QEMU/Libvirt packages and UEFI support
     environment.systemPackages = with pkgs; [
-      bridge-utils
       guestfs-tools
       virt-manager
       virt-viewer
