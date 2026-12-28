@@ -91,7 +91,7 @@
     };
     # Flexible toolkit for making desktop shells with QtQuick, for Wayland and X11
     quickshell = {
-      url = "git+https://git.outfoxxed.me/outfoxxed/quickshell?shallow=1";
+      url = "git+https://git.outfoxxed.me/quickshell/quickshell";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     # Modifies Spotify using spicetify-cli. spicetify-themes are included and available.
