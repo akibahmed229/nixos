@@ -298,7 +298,7 @@ in {
     # 5. Productivity
     libreoffice # Office suite.
     figma-linux # Figma design tool.
-    drawio # For creating diagrams
+    # drawio # For creating diagrams # FIXME: BROKEN
     # notepadqq # Text editor.
 
     # 6. Gaming & Entertainment
