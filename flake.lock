@@ -279,11 +279,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798625128,
-        "narHash": "sha256-UJsOFe6Ii5MK8bjpIAvvWugGlc5MQIulBgBoJhVvVmI=",
+        "lastModified": 1798734104,
+        "narHash": "sha256-EBfOTNraBMMW7TN1BMB571D4r5aC3E7eRLOfl+CaSck=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "92be9b8251824b857fdc27ace1b413b00a3a53d3",
+        "rev": "74d075d0d6b249101f52b7c9c2ad9f3967442931",
         "type": "github"
       },
       "original": {
@@ -899,10 +899,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1798699908,
-        "narHash": "sha256-TA1s6+G3YQo2Rgom5Hh5UKm6wkBbwRkBESZwpn6+K+Y=",
+        "lastModified": 1798791651,
+        "narHash": "sha256-YTYL/ncQUsLJjxhSLkVYZiy/2nQ/zWwCc0dPh0jIt2c=",
         "ref": "refs/heads/main",
-        "rev": "52c836e8cea0c10c802cb764eee37f4c4651d006",
+        "rev": "52c22ab584072ae1e9ef94732fe1b9bb1e4d0525",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/NUR"
